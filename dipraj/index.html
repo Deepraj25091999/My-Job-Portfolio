@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Responsive Personal Portfolio website Using HTML CSS & JavaScript | Codehal</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css'rel='stylesheet'>
+
+    
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <header>
+        <a href="#" class="logo">Dipraj</a>
+
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <nav>
+            <a href="#home" class="active">Home</a>
+            <a href="#skills">Skills</a>
+            <a href="#resume">Resume</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+    <!-- home section -->
+    <section class="home active " id="home">
+        <div class="home-detail">
+            <h1>Dipraj Rajput</h1>
+            <h2>I’m  a
+                <span style="--i:1;" data-text="Process Engineer">Process Engineer</span>
+                <span style="--i:2;" data-text="Proposal Engineer">Proposal Engineer</span>
+                
+            </h2>
+            <p>Dedicated and detail-oriented Process Engineer with strong expertise in process design, optimization, and troubleshooting within industrial operations.</p><br>
+        
+            <div class="btn-sci">
+                <a href="Dipraj_CV.pdf" class="btn" download="Dipraj_Rajput_CV.pdf">Download CV</a>
+
+                <div class="sci">
+                    <!-- <a href="#"><i class='bx bxl-github'></i></a> -->
+                    <a href="https://www.linkedin.com/in/deepraj-rajput-contactdeepraj"><i class='bx bxl-linkedin'></i></a>
+                    <!-- <a href="#"><i class='bx bxl-discord-alt'></i></a>   -->
+                    <a href="#"><i class='bx bxl-youtube'></i></a>  
+                </div>
+            </div>
+        </div>
+
+        <div class="home-img">
+            <div class="img-box">
+                <div class="img-item">
+                    <img src="images/home.png">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services section -->
+    
+    <section class="services" id="skills"> 
+        <h2 class="heading">My <span> Skills </span></h2>
+        <div class="services-container">
+            <div class="services-box">
+                <div class="icon">
+                    <!-- <i class='bx bx-code-alt'></i> -->
+                    <p class="numb">01</p>
+                    <a href="#"><i class='bx bx-arrow-back'></i></a>
+                </div>
+                    <h3>PFD & P&ID Development</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+            </div>
+
+            <div class="services-box">
+                <div class="icon">
+                    <i class='bx bxs-paint'></i>
+                    <a href="#"><i class='bx bx-arrow-back'></i></a>
+                </div>
+                <h3>Pump Hydraulic Calculation</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+            </div>
+
+            <div class="services-box">
+                <div class="icon">
+                    <i class='bx bx-code-alt'></i>
+                    <a href="#"><i class='bx bx-arrow-back'></i></a>
+                </div>
+                <h3>Heat & Mass Balance</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+            </div>
+
+            <div class="services-box">
+                <div class="icon">
+                    <i class='bx bx-network-chart'></i>
+                    <a href="#"><i class='bx bx-arrow-back'></i></a>
+                </div>
+                <h3>Line sizing & Pressure Drop Cal.</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+            </div>
+
+            <div class="services-box">
+                <div class="icon">
+                    <i class='bx bxs-data'></i>
+                    <a href="#"><i class='bx bx-arrow-back'></i></a>
+                </div>
+                <h3>Prepration Of Control Philosophy & CIP Philosophy </h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+            </div>
+
+            
+
+        </div>
+    </section>
+        <!-- resume section -->
+    <section class="resume"id="resume">
+        <div class="resume-container">
+            <div class="resume-box">
+                <h2>Why hire me?</h2>
+                <p class="desc">you should hired me because i bring strong process design and problem solving skills.</p>
+                <button class="resume-btn active">Experience</button>
+                <button class="resume-btn">Education</button>
+                <button class="resume-btn">About me</button>
+            </div>
+
+            <div class="resume-box">
+                <div class="resume-detail experience active">
+                    <h2 class="heading">My <span>Experience </span></h2>
+                    <p class="desc">“I have a total of 2 years of experience in an EPC company, with expertise in Multiple Effect Evaporators, Dryers, and Stripper Columns.</p>
+                    <div class="resume-list">
+                        <div class="resume-item">
+                            <p class="year">2023-2025</p>
+                            <h3>Process Engineer</h3>
+                            <p class="compony">Aeon India Co. Pvt. Ltd.</p>
+                            <p>Pune </p>
+                        </div>
+
+                        <div class="resume-item">
+                            <p class="year">2023</p>
+                            <h3>Process design course</h3>
+                            <p class="compony">Asian Academy</p>
+                            <p>Pune</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="resume-detail education">
+                    <h2 class="heading">My <span>Education</span></h2>
+                    <p class="desc">Here my shortest education History </p>
+                    <div class="resume-list">
+                        <div class="resume-item">
+                            <p class="year">2017 - 2022</p>
+                            <h3>Bachelor of Chemical Engineering</h3>
+                            <p class="compony">KBC NMU University</p>
+                            <p>I am a chemical engineer passout from SSBT'S COET Jalgaon  </p>
+                        </div>
+                        <div class="resume-item">
+                            <p class="year">2023 - 2023</p>
+                            <h3>Post Graduate Diploma</h3>
+                            <p class="compony">Asian Academy of proffesional training  Pune</p>
+                            <p>They provide a best training of Process Design and Simulation </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- resumé detail skill -->
+                
+
+                <div class="resume-detail about">
+                    <h2 class="heading">About <span>Me</span></h2>
+                
+                
+                    <div class="resume-list">
+                        <div class="resume-item">
+                            <p>Name <span>  Dipraj Rajput</span></p>
+                        </div>
+
+                        <div class="resume-item">
+                            <p>Gender <span>Male</span></p>
+                        </div>
+
+                        <div class="resume-item">
+                            <p>Status <span>Unmarried</span></p>
+                        </div>
+
+                        <div class="resume-item">
+                            <p>City <span>Pune</span></p>
+                        </div>
+
+                        <div class="resume-item">
+                            <p>Nationality <span>India</span></p>
+                        </div>
+
+                        <div class="resume-item">
+                            <p>Experience <span>Yes</span></p>
+                        </div>
+
+                        <div class="resume-item">
+                            <p>Full Time <span>Available</span></p>
+                        </div>
+
+
+                        <div class="resume-item">
+                            <p>Language <span>English, Marathi, Hindi</span></p>
+                        </div>
+
+                    </div>
+                </div>
+        </div>
+    </section>
+
+    <!-- portfolio section -->
+    
+
+    <!-- contact section
+    <section class="contact active">
+        <div class="contact-container">
+            <div class="contact-box">
+                <h2>Let's Work Together</h2>
+                <p class="desc">   
+                    <div class="contact-detaild"></div>
+            </div>
+
+            <div class="contact-box">
+                <form action=""></form>
+            </div>
+        </div>
+    </section> -->
+
+<!-- Contact Section -->
+<section class="contact " id="contact">
+  <h2 class="heading">Let's <span>Work Together</span></h2>
+
+  <div class="contact-container">
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=radipraj4@gmail.com" 
+       class="contact-icon" target="_blank">
+      <i class='bx bxl-gmail'></i>
+    </a>
+    <p class="contact-text">Click here for contact</p>
+  </div>
+</section>
+
+<!-- Boxicons (for Gmail icon) -->
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+<!-- Boxicons (for Gmail icon) -->
+
+
+    <script src="JS/script.js"></script>
+</body>
+</html>
